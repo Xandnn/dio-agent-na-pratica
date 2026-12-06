@@ -78,20 +78,26 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="1208" height="917" alt="Captura de tela 2026-12-06 190800" src="https://github.com/user-attachments/assets/71231c97-63fe-46b0-a257-3372bad9d8db" />
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="1235" height="918" alt="Captura de tela 2026-12-06 191050" src="https://github.com/user-attachments/assets/ca528223-50eb-467f-b721-07cd04e18aea" />
+
+<img width="1241" height="917" alt="Captura de tela 2026-12-06 191114" src="https://github.com/user-attachments/assets/360a1601-bb60-4cbb-96d7-29c862176234" />
+
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="1230" height="903" alt="Captura de tela 2026-12-06 193212" src="https://github.com/user-attachments/assets/0e9c6cd8-481e-4073-a78c-4ae8387c52f8" />
+
+<img width="1223" height="910" alt="Captura de tela 2026-12-06 193621" src="https://github.com/user-attachments/assets/a2f92372-4ce4-487d-a9e5-1f2e2d3edf41" />
+
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="1175" height="855" alt="Captura de tela 2026-12-06 194843" src="https://github.com/user-attachments/assets/84cc5151-8817-4feb-9e28-fa74bdbfc538" />
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Sendo breve, foi interessante ter meu agente pessoal que me ajuda a sanar questões e evoluir meu projeto tem sido uma situação interessante, ansioso ainda pra saber aonde nós iremos chegar :)
